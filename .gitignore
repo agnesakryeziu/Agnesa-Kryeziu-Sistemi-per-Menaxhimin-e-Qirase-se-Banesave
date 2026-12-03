@@ -1,18 +1,18 @@
-# Ambienti virtual
 .venv/
-
-# Skedaret e perkohshem te Python
-_pycache_/
-pycache/
+venv/
+__pycache__/
 *.pyc
-
-# Te dhenat sekrete
+*.pyo
+*.pyd
 .env
-
-# Skedaret lokale te editorit
+.env.*
+!.env.example
 .vscode/
-
-# Databaza lokale SQLite
+.idea/
 db.sqlite3
-
 media/
+staticfiles/
+.coverage
+htmlcov/
+.pytest_cache/
+*.log
